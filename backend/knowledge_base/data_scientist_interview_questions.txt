@@ -1,0 +1,29 @@
+Data Scientist Interview Questions (Reference Bank)
+
+Technical:
+1. Explain the bias-variance trade-off.
+2. What is the difference between supervised and unsupervised learning?
+3. How do you handle missing data in a dataset?
+4. Explain precision, recall, and the F1 score. When does each matter?
+5. What is regularisation (L1 vs L2) and why is it used?
+6. Describe cross-validation and why it is important.
+7. How would you detect and handle outliers?
+8. Explain the difference between bagging and boosting.
+9. What is overfitting and how do you prevent it?
+10. How do you evaluate a regression model vs a classification model?
+11. Explain p-values and statistical significance.
+12. How do you choose features for a model?
+
+Practical:
+- Walk through how you would build a churn prediction model end to end.
+- How would you A/B test a new recommendation algorithm?
+
+Behavioural:
+1. Describe a data project that delivered measurable business impact.
+2. How do you explain a complex model to non-technical stakeholders?
+3. Tell me about a time your analysis changed a decision.
+4. How do you ensure data quality and reproducibility?
+5. Describe a time you had to work with messy or incomplete data.
+
+Answer tips: Show your reasoning, state assumptions, and connect technical
+choices to business outcomes.

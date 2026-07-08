@@ -1,0 +1,30 @@
+Software Engineer Interview Questions (Reference Bank)
+
+Technical:
+1. Explain the difference between a process and a thread.
+2. How does a hash map work, and what is its average time complexity?
+3. Describe REST principles and when you would use them over GraphQL.
+4. What is the difference between SQL and NoSQL databases? Give use cases.
+5. How would you design a rate limiter for an API?
+6. Explain database indexing and its trade-offs.
+7. What are the SOLID principles? Give an example of one.
+8. How do you handle concurrency and race conditions?
+9. Describe how you would debug a slow endpoint in production.
+10. Explain caching strategies (write-through, write-back, cache invalidation).
+11. What happens when you type a URL into the browser and press enter?
+12. How do you ensure code quality (tests, reviews, CI/CD)?
+
+System Design:
+- Design a URL shortener.
+- Design a news feed.
+- Design a chat application.
+
+Behavioural:
+1. Tell me about a challenging bug you solved.
+2. Describe a time you disagreed with a teammate and how you resolved it.
+3. How do you prioritise tasks under a tight deadline?
+4. Tell me about a project you are most proud of.
+5. Describe a time you received critical feedback and what you did.
+
+Answer tips: Use the STAR method (Situation, Task, Action, Result) for
+behavioural questions and quantify impact where possible.

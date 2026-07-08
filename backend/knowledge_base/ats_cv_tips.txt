@@ -1,0 +1,27 @@
+ATS-Friendly CV Tips
+
+Applicant Tracking Systems (ATS) scan CVs before a human reads them. To pass:
+
+1. Use a simple, single-column layout. Avoid tables, text boxes, headers/footers,
+   and images for important content, as many ATS parsers ignore them.
+
+2. Use standard section headings: "Summary", "Experience", "Education", "Skills".
+
+3. Include keywords from the job description naturally in your experience and
+   skills sections, but only where they are truthful.
+
+4. Save and submit as PDF or DOCX unless the application specifies otherwise.
+   Both are widely supported.
+
+5. Spell out acronyms at least once, e.g. "Continuous Integration (CI)".
+
+6. Use standard fonts (Arial, Calibri, Times New Roman) at 10-12pt.
+
+7. Avoid graphics-based skill ratings (e.g. star bars). ATS cannot read them.
+
+8. Name the file clearly: "Firstname_Lastname_CV.pdf".
+
+9. Match the job title where appropriate so keyword matching scores higher.
+
+10. Do not keyword-stuff. Recruiters notice unnatural repetition and it can hurt
+    readability for the human reviewer.

@@ -1,0 +1,29 @@
+CV Writing Guidelines
+
+1. Start with a concise professional summary (2-4 lines) that states your role,
+   years of experience, and core strengths. Tailor it to the target job.
+
+2. Use strong action verbs to begin each experience bullet: built, led, designed,
+   implemented, optimised, automated, delivered, reduced, increased.
+
+3. Quantify achievements wherever possible. Numbers stand out:
+   - "Reduced page load time by 40%"
+   - "Led a team of 5 engineers"
+   - "Processed 1M+ daily transactions"
+
+4. Keep bullet points focused on impact and outcomes, not just responsibilities.
+   Prefer: "Cut deployment time by 60% by introducing CI/CD" over
+   "Responsible for deployments".
+
+5. List the most relevant and recent experience first. Keep the CV to 1-2 pages.
+
+6. Group skills logically (e.g. Languages, Frameworks, Tools, Cloud) and only
+   list skills you can genuinely discuss in an interview.
+
+7. Match the language of the job description. If the job asks for "REST APIs",
+   use that exact phrasing where it honestly applies to your experience.
+
+8. Proofread for spelling, consistent tense, and consistent formatting.
+
+9. Never fabricate experience, skills, certifications, or achievements. Only
+   present what is true and verifiable.
