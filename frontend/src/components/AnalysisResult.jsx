@@ -11,7 +11,7 @@ export default function AnalysisResult({ result }) {
     <div className="results">
       <JobAnalysis jobAnalysis={result.job_analysis} />
       <SkillsMatchTable cvMatch={result.cv_match} />
-      <CVSuggestions suggestions={result.cv_suggestions} />
+      {/* <CVSuggestions suggestions={result.cv_suggestions} /> */}
       <CoverLetter coverLetter={result.cover_letter} />
       <InterviewQA questions={result.interview_qa} />
 
